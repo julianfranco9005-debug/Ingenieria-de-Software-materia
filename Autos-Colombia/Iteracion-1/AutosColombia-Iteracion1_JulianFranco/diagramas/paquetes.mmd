@@ -1,0 +1,17 @@
+flowchart TB
+subgraph Presentacion
+Angular[Angular]
+end
+subgraph Aplicacion
+FastAPI[FastAPI]
+Servicios[Reglas de negocio]
+Schemas[Esquemas Pydantic]
+FastAPI --> Servicios --> Schemas
+end
+subgraph Persistencia
+ORM[SQLAlchemy ORM]
+Postgres[(PostgreSQL)]
+ORM --> Postgres
+end
+Angular --> FastAPI
+Servicios --> ORM

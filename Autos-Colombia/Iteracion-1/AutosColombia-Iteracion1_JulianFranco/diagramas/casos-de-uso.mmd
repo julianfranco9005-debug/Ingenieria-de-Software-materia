@@ -1,0 +1,11 @@
+flowchart LR
+    Admin[Administrador] --- UC1([RF01 Registrar vehículos])
+    Admin --- UC3([RF03 Actualizar vehículos])
+    Admin --- UC8([RF08 Consultar historial])
+    Operador[Operador] --- UC2([RF02 Consultar vehículos])
+    Operador --- UC4([RF04 Registrar entrada])
+    Operador --- UC5([RF05 Validar ingreso])
+    Operador --- UC6([RF06 Registrar salida])
+    Operador --- UC7([RF07 Consultar estado])
+    Operador --- UC9([RF09 Consultar celdas])
+    Operador --- UC10([RF10 Validar salida])

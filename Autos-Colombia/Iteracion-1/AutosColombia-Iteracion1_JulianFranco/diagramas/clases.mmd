@@ -1,0 +1,9 @@
+classDiagram
+class Vehiculo { +id; +placa; +color; +modelo; +marca; +tipo }
+class Celda { +id; +codigo; +tipo }
+class Operador { +id; +nombre; +telefono }
+class Estancia { +id; +vehiculo_id; +celda_id; +entrada; +salida; +operador_entrada_id; +operador_salida_id }
+Vehiculo "1" --> "0..*" Estancia
+Celda "1" --> "0..*" Estancia
+Operador "1" --> "0..*" Estancia : registra entrada
+Operador "0..1" --> "0..*" Estancia : registra salida
